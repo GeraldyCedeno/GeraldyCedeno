@@ -19,7 +19,7 @@ clean firmware, and data-driven engineering decisions.
 
 # Featured Projects
 
-![alt text](image.png)
+<img width="1723" height="855" alt="Telemetry" src="https://github.com/user-attachments/assets/0e805941-2f67-4491-8dd9-e21e5dd09b9b" />
 
 ### TinyTemp – Ultra-Low Power Digital Thermometer
 ATtiny85 + TMP36 + SSD1306 OLED
